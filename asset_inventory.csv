@@ -1,0 +1,221 @@
+AssetID,AssetName,AssetType,Department,Software,SoftwareVersion,Environment,Criticality,InstallDate,LastPatchedDate,EOLDate
+AST-00001,WKS-MKT-0001,Desktop,Marketing,Windows,10,Production,Low,2018-04-18,2025-03-29,2025-10-14
+AST-00002,DB-CBK-001,Database,Commercial Banking,MySQL,5.7,Production,High,2014-03-12,2023-02-18,2023-10-31
+AST-00003,SVR-RB-0001,Server,Retail Banking,Red Hat Enterprise Linux,7,Production,High,2022-07-13,2024-07-09,2024-06-30
+AST-00004,WKS-CS-0001,Desktop,Customer Service,Windows,11 23H2,Development,Low,2024-05-18,2025-05-06,2025-11-11
+AST-00005,WKS-TRY-0001,Desktop,Treasury,Windows,11 22H2,Development,Medium,2018-07-20,2024-03-04,2024-10-08
+AST-00006,SVR-DA-0001,Server,Data & Analytics,Ubuntu Server,18.04 LTS,Production,Medium,2013-11-26,2023-04-26,2023-05-31
+AST-00007,Trade Settlement Engine (Production),Application,Trading & Markets,Trade Settlement Engine,v3.0,Production,Medium,2023-11-10,2026-05-31,2026-10-21
+AST-00008,DB-HR-001,Database,Human Resources,SQL Server,2014,Production,Low,2017-10-09,2023-11-22,2024-07-09
+AST-00009,Trade Settlement Engine (Production),Application,Treasury,Trade Settlement Engine,v3.0,Production,High,2020-11-25,2026-04-10,2026-10-21
+AST-00010,SVR-MKT-0001,Server,Marketing,Windows Server,2022,Development,Low,2025-06-04,2026-03-18,2031-10-14
+AST-00011,SVR-TRY-0001,Server,Treasury,CentOS Linux,7,Production,Low,2018-10-04,2024-02-19,2024-06-30
+AST-00012,WKS-HR-0001,Desktop,Human Resources,Windows,11 22H2,Production,Medium,2023-05-24,2024-02-09,2024-10-08
+AST-00013,SVR-WLM-0001,Server,Wealth Management,Ubuntu Server,18.04 LTS,Production,Low,2015-10-14,2023-06-20,2023-05-31
+AST-00014,SVR-CORE-0001,Server,Core Banking Systems,Red Hat Enterprise Linux,8,Production,High,2024-07-25,2026-04-05,2029-05-31
+AST-00015,SVR-ITI-0001,Server,IT Infrastructure,Ubuntu Server,24.04 LTS,Production,Low,2025-11-16,2026-06-17,2029-04-25
+AST-00016,WKS-TRD-0001,Desktop,Trading & Markets,Windows,11 22H2,Production,Low,2015-10-18,2024-02-05,2024-10-08
+AST-00017,SVR-CS-0001,Server,Customer Service,Windows Server,2016,Development,Medium,2023-09-22,2026-03-16,2027-01-12
+AST-00018,WKS-ITI-0001,Desktop,IT Infrastructure,Windows,11 24H2,Production,Low,2022-12-29,2026-03-02,2026-10-13
+AST-00019,SVR-CS-0002,Server,Customer Service,Ubuntu Server,24.04 LTS,Production,High,2023-02-19,2026-03-28,2029-04-25
+AST-00020,SVR-MKT-0002,Server,Marketing,Windows Server,2012 R2,Development,Low,2016-09-24,2023-09-26,2023-10-10
+AST-00021,WKS-FIN-0001,Desktop,Finance & Accounting,Windows,10,Production,Low,2025-03-25,2025-09-04,2025-10-14
+AST-00022,SVR-CS-0003,Server,Customer Service,Ubuntu Server,18.04 LTS,Production,Low,2022-02-24,2023-06-01,2023-05-31
+AST-00023,WKS-RB-0001,Desktop,Retail Banking,Windows,11 24H2,Production,Medium,2020-11-09,2026-05-17,2026-10-13
+AST-00024,SVR-CBK-0001,Server,Commercial Banking,Red Hat Enterprise Linux,7,Production,Low,2019-12-14,2023-11-08,2024-06-30
+AST-00025,WKS-TRD-0002,Desktop,Trading & Markets,Windows,11 22H2,Production,Medium,2020-12-09,2024-04-05,2024-10-08
+AST-00026,Trade Settlement Engine (Development),Application,Trading & Markets,Trade Settlement Engine,v3.0,Development,Low,2025-04-12,2026-04-20,2026-10-21
+AST-00027,WKS-CORE-0001,Desktop,Core Banking Systems,Windows,11 23H2,Development,Medium,2020-12-06,2025-04-16,2025-11-11
+AST-00028,SVR-DA-0002,Server,Data & Analytics,Windows Server,2012 R2,Production,High,2020-05-18,2023-05-05,2023-10-10
+AST-00029,DB-TRY-001,Database,Treasury,SQL Server,2014,Production,High,2014-11-17,2024-03-30,2024-07-09
+AST-00030,SVR-CORE-0002,Server,Core Banking Systems,Red Hat Enterprise Linux,8,Production,Medium,2020-11-25,2026-07-24,2029-05-31
+AST-00031,SVR-CS-0004,Server,Customer Service,Ubuntu Server,22.04 LTS,Production,Medium,2018-05-14,2026-03-24,2027-04-21
+AST-00032,WKS-CORE-0002,Desktop,Core Banking Systems,Windows,11 24H2,Development,High,2017-05-24,2026-03-25,2026-10-13
+AST-00033,DB-TRY-002,Database,Treasury,SQL Server,2016,Production,High,2022-07-21,2026-06-03,2026-07-14
+AST-00034,SVR-TRY-0002,Server,Treasury,Ubuntu Server,22.04 LTS,Development,Low,2018-02-25,2026-06-21,2027-04-21
+AST-00035,Core Ledger System (Development),Application,Core Banking Systems,Core Ledger System,v7.1,Development,Low,2024-03-26,2026-03-03,2028-03-01
+AST-00036,AML Screening Engine (Production),Application,Fraud & AML,AML Screening Engine,v4.5,Production,Low,2021-11-24,2026-01-20,2026-06-30
+AST-00037,Teller Cash Management (Production),Application,Retail Banking,Teller Cash Management,v2.0,Production,Low,2021-02-05,2026-05-06,2026-09-18
+AST-00038,DB-WLM-001,Database,Wealth Management,SQL Server,2022,Development,Medium,2025-02-25,2026-07-02,2032-01-12
+AST-00039,SVR-DA-0003,Server,Data & Analytics,Windows Server,2012 R2,Development,High,2014-06-18,2023-06-22,2023-10-10
+AST-00040,WKS-RB-0002,Desktop,Retail Banking,Windows,11 22H2,Development,High,2015-09-04,2024-04-16,2024-10-08
+AST-00041,SVR-WLM-0002,Server,Wealth Management,Windows Server,2019,Production,Medium,2025-06-02,2026-05-02,2029-01-09
+AST-00042,SVR-WLM-0003,Server,Wealth Management,Windows Server,2012 R2 (ESU Yr3),Development,Medium,2023-02-16,2026-07-11,2026-10-13
+AST-00043,SVR-MKT-0003,Server,Marketing,Red Hat Enterprise Linux,8,Production,High,2022-05-25,2026-06-09,2029-05-31
+AST-00044,WKS-AML-0001,Desktop,Fraud & AML,Windows,11 24H2,Development,Low,2017-08-08,2026-03-02,2026-10-13
+AST-00045,Core Ledger System (Production),Application,Core Banking Systems,Core Ledger System,v7.1,Production,High,2023-11-05,2026-05-06,2028-03-01
+AST-00046,WKS-TRY-0002,Desktop,Treasury,Windows,10,Production,Low,2017-07-24,2025-08-29,2025-10-14
+AST-00047,DB-RB-001,Database,Retail Banking,MySQL,5.7,Development,Low,2020-01-21,2023-07-06,2023-10-31
+AST-00048,SVR-RSK-0001,Server,Risk & Compliance,Windows Server,2016,Production,High,2018-03-28,2026-07-19,2027-01-12
+AST-00049,SVR-MKT-0004,Server,Marketing,Windows Server,2019,Production,Medium,2021-12-28,2026-07-07,2029-01-09
+AST-00050,Loan Origination Platform (Production),Application,Retail Banking,Loan Origination Platform,v3.2,Production,High,2025-11-29,2026-05-09,2026-08-09
+AST-00051,WKS-HR-0002,Desktop,Human Resources,Windows,11 22H2,Development,Low,2016-08-02,2024-08-25,2024-10-08
+AST-00052,WKS-CBK-0001,Desktop,Commercial Banking,Windows,10,Production,Low,2023-07-17,2025-04-03,2025-10-14
+AST-00053,Wealth Advisory Dashboard (Production),Application,Wealth Management,Wealth Advisory Dashboard,v1.8,Production,High,2017-08-06,2026-05-17,2027-02-14
+AST-00054,Loan Origination Platform (Production),Application,Commercial Banking,Loan Origination Platform,v3.2,Production,High,2019-05-30,2026-03-26,2026-08-09
+AST-00055,WKS-DA-0001,Desktop,Data & Analytics,Windows,11 24H2,Production,Low,2019-06-11,2026-04-10,2026-10-13
+AST-00056,Trade Settlement Engine (Production),Application,Trading & Markets,Trade Settlement Engine,v3.0,Production,Low,2020-07-14,2026-06-13,2026-10-21
+AST-00057,AML Screening Engine (Production),Application,Risk & Compliance,AML Screening Engine,v4.5,Production,Medium,2024-05-13,2025-11-27,2026-06-30
+AST-00058,SVR-TRY-0003,Server,Treasury,Ubuntu Server,22.04 LTS,Production,High,2022-06-21,2026-05-28,2027-04-21
+AST-00059,DB-TRY-003,Database,Treasury,SQL Server,2019,Production,High,2022-03-12,2026-06-10,2030-01-08
+AST-00060,Customer Portal (Production),Application,Marketing,Customer Portal,v9.0,Production,High,2021-10-26,2026-07-15,2027-05-01
+AST-00061,SVR-TRD-0001,Server,Trading & Markets,Windows Server,2022,Production,High,2023-04-12,2026-03-09,2031-10-14
+AST-00062,WKS-WLM-0001,Desktop,Wealth Management,Windows,11 23H2,Production,Medium,2021-08-08,2025-04-14,2025-11-11
+AST-00063,WKS-RB-0003,Desktop,Retail Banking,Windows,11 23H2,Production,Low,2015-11-20,2025-11-07,2025-11-11
+AST-00064,WKS-AML-0002,Desktop,Fraud & AML,Windows,11 22H2,Production,Low,2022-03-23,2024-06-29,2024-10-08
+AST-00065,DB-MKT-001,Database,Marketing,SQL Server,2016,Development,Low,2022-03-24,2026-03-24,2026-07-14
+AST-00066,WKS-ITI-0002,Desktop,IT Infrastructure,Windows,11 23H2,Production,Low,2020-08-01,2025-08-27,2025-11-11
+AST-00067,Wealth Advisory Dashboard (Production),Application,Wealth Management,Wealth Advisory Dashboard,v1.8,Production,High,2017-02-17,2026-05-16,2027-02-14
+AST-00068,WKS-CORE-0003,Desktop,Core Banking Systems,Windows,11 23H2,Production,Low,2023-06-12,2025-06-03,2025-11-11
+AST-00069,DB-HR-002,Database,Human Resources,SQL Server,2017,Production,High,2023-07-26,2026-05-24,2027-10-12
+AST-00070,AML Screening Engine (Production),Application,Risk & Compliance,AML Screening Engine,v4.5,Production,High,2018-09-25,2025-12-17,2026-06-30
+AST-00071,SVR-DA-0004,Server,Data & Analytics,Ubuntu Server,22.04 LTS,Development,Low,2018-02-15,2026-06-24,2027-04-21
+AST-00072,WKS-MKT-0002,Desktop,Marketing,Windows,11 22H2,Production,Medium,2020-04-26,2024-08-03,2024-10-08
+AST-00073,DB-CS-001,Database,Customer Service,SQL Server,2014,Development,Medium,2015-09-21,2024-05-17,2024-07-09
+AST-00074,Legacy Reporting Suite (Production),Application,Finance & Accounting,Legacy Reporting Suite,v4.0,Production,Medium,2015-11-03,2022-06-21,2023-01-15
+AST-00075,Java Runtime Environment (Development),Application,Data & Analytics,Java Runtime Environment,8,Development,Low,2026-01-01,2026-06-21,2030-12-31
+AST-00076,DB-WLM-002,Database,Wealth Management,MySQL,5.7,Development,Low,2019-12-25,2023-09-19,2023-10-31
+AST-00077,DB-CORE-001,Database,Core Banking Systems,PostgreSQL,9.6,Production,Medium,2014-08-22,2021-07-05,2021-11-11
+AST-00078,WKS-RSK-0001,Desktop,Risk & Compliance,Windows,11 22H2,Production,Medium,2022-10-11,2024-06-06,2024-10-08
+AST-00079,WKS-TRD-0003,Desktop,Trading & Markets,Windows,10,Production,Low,2020-02-01,2025-04-05,2025-10-14
+AST-00080,SVR-AML-0001,Server,Fraud & AML,Ubuntu Server,20.04 LTS,Production,High,2020-01-31,2024-10-04,2025-05-31
+AST-00081,WKS-FIN-0002,Desktop,Finance & Accounting,Windows,10,Development,Low,2022-04-01,2025-07-30,2025-10-14
+AST-00082,Customer Portal (Development),Application,Marketing,Customer Portal,v9.0,Development,Low,2022-01-13,2026-07-15,2027-05-01
+AST-00083,WKS-CORE-0004,Desktop,Core Banking Systems,Windows,11 22H2,Production,High,2019-08-31,2024-09-16,2024-10-08
+AST-00084,WKS-MKT-0003,Desktop,Marketing,Windows,11 24H2,Production,Low,2022-01-11,2026-04-01,2026-10-13
+AST-00085,WKS-DA-0002,Desktop,Data & Analytics,Windows,11 24H2,Production,Low,2017-02-03,2026-03-21,2026-10-13
+AST-00086,SVR-TRD-0002,Server,Trading & Markets,Ubuntu Server,22.04 LTS,Production,High,2021-07-23,2026-05-22,2027-04-21
+AST-00087,WKS-RSK-0002,Desktop,Risk & Compliance,Windows,11 24H2,Production,Low,2021-07-07,2026-05-03,2026-10-13
+AST-00088,WKS-AML-0003,Desktop,Fraud & AML,Windows,10,Production,Low,2016-07-24,2025-02-06,2025-10-14
+AST-00089,AML Screening Engine (Production),Application,Fraud & AML,AML Screening Engine,v4.5,Production,Medium,2019-03-06,2025-12-06,2026-06-30
+AST-00090,SVR-CORE-0003,Server,Core Banking Systems,Windows Server,2019,Development,Low,2023-03-02,2026-04-11,2029-01-09
+AST-00091,Legacy Reporting Suite (Development),Application,Data & Analytics,Legacy Reporting Suite,v4.0,Development,Medium,2014-11-18,2022-09-26,2023-01-15
+AST-00092,SVR-DA-0005,Server,Data & Analytics,Windows Server,2022,Development,Low,2023-11-23,2026-06-09,2031-10-14
+AST-00093,SVR-MKT-0005,Server,Marketing,Red Hat Enterprise Linux,7,Development,Low,2017-03-23,2023-11-25,2024-06-30
+AST-00094,SVR-DA-0006,Server,Data & Analytics,Red Hat Enterprise Linux,8,Development,Medium,2025-10-07,2026-03-10,2029-05-31
+AST-00095,WKS-CBK-0002,Desktop,Commercial Banking,Windows,11 23H2,Production,Low,2019-09-11,2025-02-20,2025-11-11
+AST-00096,Core Ledger System (Development),Application,Finance & Accounting,Core Ledger System,v7.1,Development,Low,2025-04-19,2026-06-25,2028-03-01
+AST-00097,WKS-DA-0003,Desktop,Data & Analytics,Windows,11 23H2,Production,Medium,2021-11-26,2025-10-19,2025-11-11
+AST-00098,Wealth Advisory Dashboard (Production),Application,Wealth Management,Wealth Advisory Dashboard,v1.8,Production,High,2019-11-18,2026-03-22,2027-02-14
+AST-00099,WKS-DA-0004,Desktop,Data & Analytics,Windows,11 24H2,Production,High,2021-01-14,2026-05-25,2026-10-13
+AST-00100,Teller Cash Management (Production),Application,Retail Banking,Teller Cash Management,v2.0,Production,High,2025-08-31,2026-05-05,2026-09-18
+AST-00101,Legacy Reporting Suite (Production),Application,Finance & Accounting,Legacy Reporting Suite,v4.0,Production,High,2018-11-03,2022-07-26,2023-01-15
+AST-00102,DB-ITI-001,Database,IT Infrastructure,PostgreSQL,9.6,Development,Low,2019-08-12,2021-10-15,2021-11-11
+AST-00103,WKS-CBK-0003,Desktop,Commercial Banking,Windows,10,Production,Medium,2020-04-29,2025-05-21,2025-10-14
+AST-00104,WKS-ITI-0003,Desktop,IT Infrastructure,Windows,11 24H2,Production,Medium,2021-07-23,2026-07-18,2026-10-13
+AST-00105,DB-RSK-001,Database,Risk & Compliance,SQL Server,2022,Production,High,2022-09-18,2026-04-18,2032-01-12
+AST-00106,DB-TRY-004,Database,Treasury,SQL Server,2017,Production,Medium,2023-03-20,2026-05-09,2027-10-12
+AST-00107,Fraud Detection Engine (Development),Application,Fraud & AML,Fraud Detection Engine,v6.0,Development,Medium,2025-12-07,2026-04-18,2026-08-04
+AST-00108,WKS-RB-0004,Desktop,Retail Banking,Windows,11 23H2,Production,High,2017-04-15,2025-07-04,2025-11-11
+AST-00109,SVR-MKT-0006,Server,Marketing,Windows Server,2022,Development,Medium,2025-05-14,2026-07-03,2031-10-14
+AST-00110,SVR-CORE-0004,Server,Core Banking Systems,Windows Server,2022,Production,Low,2023-09-13,2026-04-16,2031-10-14
+AST-00111,SVR-CBK-0002,Server,Commercial Banking,Ubuntu Server,22.04 LTS,Development,High,2021-10-20,2026-07-03,2027-04-21
+AST-00112,WKS-TRD-0004,Desktop,Trading & Markets,Windows,10,Production,High,2022-02-07,2025-06-21,2025-10-14
+AST-00113,SVR-CS-0005,Server,Customer Service,Ubuntu Server,24.04 LTS,Production,Medium,2026-01-02,2026-04-26,2029-04-25
+AST-00114,WKS-RSK-0003,Desktop,Risk & Compliance,Windows,11 24H2,Development,Low,2021-08-06,2026-05-17,2026-10-13
+AST-00115,SVR-CBK-0003,Server,Commercial Banking,CentOS Linux,7,Development,Medium,2016-10-31,2024-01-20,2024-06-30
+AST-00116,SVR-TRD-0003,Server,Trading & Markets,Windows Server,2019,Production,High,2020-10-14,2026-02-28,2029-01-09
+AST-00117,DB-RSK-002,Database,Risk & Compliance,PostgreSQL,9.6,Production,Medium,2015-02-06,2021-07-08,2021-11-11
+AST-00118,WKS-RSK-0004,Desktop,Risk & Compliance,Windows,11 22H2,Production,Low,2021-10-14,2024-11-08,2024-10-08
+AST-00119,Trade Settlement Engine (Production),Application,Trading & Markets,Trade Settlement Engine,v3.0,Production,Low,2024-01-27,2026-04-07,2026-10-21
+AST-00120,Core Ledger System (Production),Application,Core Banking Systems,Core Ledger System,v7.1,Production,Low,2021-08-14,2026-07-23,2028-03-01
+AST-00121,WKS-MKT-0004,Desktop,Marketing,Windows,11 24H2,Production,Low,2021-04-20,2026-05-08,2026-10-13
+AST-00122,WKS-DA-0005,Desktop,Data & Analytics,Windows,10,Production,Low,2020-08-20,2025-07-01,2025-10-14
+AST-00123,SVR-HR-0001,Server,Human Resources,Windows Server,2019,Development,Low,2025-06-25,2026-07-28,2029-01-09
+AST-00124,Java Runtime Environment (Production),Application,Data & Analytics,Java Runtime Environment,8,Production,Medium,2025-04-13,2026-04-13,2030-12-31
+AST-00125,DB-TRD-001,Database,Trading & Markets,SQL Server,2022,Development,Low,2024-06-24,2026-07-03,2032-01-12
+AST-00126,WKS-AML-0004,Desktop,Fraud & AML,Windows,11 24H2,Production,Medium,2017-12-17,2026-04-10,2026-10-13
+AST-00127,DB-HR-003,Database,Human Resources,SQL Server,2022,Development,Low,2025-02-13,2026-03-09,2032-01-12
+AST-00128,SVR-CBK-0004,Server,Commercial Banking,Ubuntu Server,18.04 LTS,Development,Low,2017-12-13,2023-05-24,2023-05-31
+AST-00129,SVR-CORE-0005,Server,Core Banking Systems,Ubuntu Server,24.04 LTS,Production,High,2021-06-04,2026-07-10,2029-04-25
+AST-00130,DB-CS-002,Database,Customer Service,PostgreSQL,9.6,Production,High,2014-11-11,2021-11-22,2021-11-11
+AST-00131,SVR-CORE-0006,Server,Core Banking Systems,CentOS Linux,7,Production,Medium,2021-07-26,2024-08-10,2024-06-30
+AST-00132,DB-ITI-002,Database,IT Infrastructure,SQL Server,2022,Production,High,2024-04-28,2026-03-23,2032-01-12
+AST-00133,Core Ledger System (Development),Application,Finance & Accounting,Core Ledger System,v7.1,Development,Low,2025-06-08,2026-04-08,2028-03-01
+AST-00134,DB-MKT-002,Database,Marketing,MySQL,5.7,Production,Low,2023-03-14,2023-11-16,2023-10-31
+AST-00135,SVR-TRD-0004,Server,Trading & Markets,Ubuntu Server,24.04 LTS,Production,Medium,2026-01-16,2026-07-08,2029-04-25
+AST-00136,SVR-RSK-0002,Server,Risk & Compliance,Windows Server,2012 R2 (ESU Yr3),Development,Low,2021-06-10,2026-05-26,2026-10-13
+AST-00137,WKS-RSK-0005,Desktop,Risk & Compliance,Windows,10,Production,Low,2025-03-08,2025-11-13,2025-10-14
+AST-00138,WKS-AML-0005,Desktop,Fraud & AML,Windows,11 24H2,Production,Medium,2025-05-05,2026-07-17,2026-10-13
+AST-00139,AML Screening Engine (Production),Application,Fraud & AML,AML Screening Engine,v4.5,Production,High,2019-02-13,2026-05-01,2026-06-30
+AST-00140,DB-WLM-003,Database,Wealth Management,Oracle Database,19c,Development,Low,2024-08-23,2026-04-07,2027-04-30
+AST-00141,SVR-DA-0007,Server,Data & Analytics,Ubuntu Server,24.04 LTS,Production,High,2020-06-12,2026-06-20,2029-04-25
+AST-00142,Loan Origination Platform (Production),Application,Retail Banking,Loan Origination Platform,v3.2,Production,High,2023-12-14,2026-04-08,2026-08-09
+AST-00143,DB-AML-001,Database,Fraud & AML,SQL Server,2022,Development,Low,2024-04-07,2026-03-20,2032-01-12
+AST-00144,Fraud Detection Engine (Development),Application,Fraud & AML,Fraud Detection Engine,v6.0,Development,Low,2023-08-17,2026-07-02,2026-08-04
+AST-00145,SVR-TRY-0004,Server,Treasury,Windows Server,2012 R2 (ESU Yr3),Production,Medium,2020-01-05,2026-04-27,2026-10-13
+AST-00146,WKS-CS-0002,Desktop,Customer Service,Windows,10,Production,Medium,2016-12-01,2025-09-01,2025-10-14
+AST-00147,SVR-RB-0002,Server,Retail Banking,Windows Server,2012 R2,Production,High,2014-05-29,2023-06-12,2023-10-10
+AST-00148,WKS-ITI-0004,Desktop,IT Infrastructure,Windows,11 22H2,Production,Medium,2022-06-03,2024-04-13,2024-10-08
+AST-00149,SVR-DA-0008,Server,Data & Analytics,Ubuntu Server,20.04 LTS,Development,Medium,2020-12-31,2025-06-28,2025-05-31
+AST-00150,WKS-CORE-0005,Desktop,Core Banking Systems,Windows,11 23H2,Production,Low,2015-12-22,2025-10-10,2025-11-11
+AST-00151,DB-CBK-002,Database,Commercial Banking,SQL Server,2017,Production,High,2021-08-29,2026-07-28,2027-10-12
+AST-00152,Legacy Reporting Suite (Production),Application,Finance & Accounting,Legacy Reporting Suite,v4.0,Production,Low,2016-06-07,2022-07-30,2023-01-15
+AST-00153,Core Ledger System (Production),Application,Core Banking Systems,Core Ledger System,v7.1,Production,High,2022-03-13,2026-07-25,2028-03-01
+AST-00154,DB-FIN-001,Database,Finance & Accounting,SQL Server,2014,Development,Low,2017-08-09,2023-10-17,2024-07-09
+AST-00155,DB-DA-001,Database,Data & Analytics,SQL Server,2014,Development,Low,2023-11-13,2024-04-07,2024-07-09
+AST-00156,SVR-TRY-0005,Server,Treasury,Ubuntu Server,18.04 LTS,Production,Medium,2020-05-19,2023-01-09,2023-05-31
+AST-00157,DB-HR-004,Database,Human Resources,SQL Server,2017,Production,High,2024-10-27,2026-03-10,2027-10-12
+AST-00158,WKS-MKT-0005,Desktop,Marketing,Windows,11 23H2,Production,Low,2019-03-06,2025-07-31,2025-11-11
+AST-00159,SVR-CS-0006,Server,Customer Service,Windows Server,2016,Production,Medium,2021-02-20,2026-07-13,2027-01-12
+AST-00160,SVR-RSK-0003,Server,Risk & Compliance,Windows Server,2016,Development,Low,2022-06-10,2026-05-14,2027-01-12
+AST-00161,WKS-CORE-0006,Desktop,Core Banking Systems,Windows,10,Development,Low,2017-05-15,2025-05-12,2025-10-14
+AST-00162,DB-FIN-002,Database,Finance & Accounting,Oracle Database,19c,Development,Low,2021-06-08,2026-03-23,2027-04-30
+AST-00163,SVR-CBK-0005,Server,Commercial Banking,Ubuntu Server,24.04 LTS,Production,High,2022-04-05,2026-07-27,2029-04-25
+AST-00164,WKS-CBK-0004,Desktop,Commercial Banking,Windows,11 23H2,Production,Low,2021-02-26,2025-02-26,2025-11-11
+AST-00165,HR Payroll System (Production),Application,Human Resources,HR Payroll System,v5.2,Production,Low,2023-02-17,2025-11-28,2025-12-31
+AST-00166,SVR-CBK-0006,Server,Commercial Banking,Ubuntu Server,20.04 LTS,Production,Low,2015-11-02,2025-02-05,2025-05-31
+AST-00167,SVR-ITI-0002,Server,IT Infrastructure,Windows Server,2019,Production,Medium,2024-02-13,2026-06-02,2029-01-09
+AST-00168,DB-WLM-004,Database,Wealth Management,MySQL,5.7,Production,Low,2021-12-26,2023-04-23,2023-10-31
+AST-00169,DB-DA-002,Database,Data & Analytics,PostgreSQL,9.6,Production,Medium,2015-01-02,2021-03-02,2021-11-11
+AST-00170,SVR-TRY-0006,Server,Treasury,Ubuntu Server,22.04 LTS,Development,Low,2018-06-03,2026-06-02,2027-04-21
+AST-00171,HR Payroll System (Production),Application,Human Resources,HR Payroll System,v5.2,Production,Low,2018-02-18,2025-06-06,2025-12-31
+AST-00172,Core Ledger System (Production),Application,Core Banking Systems,Core Ledger System,v7.1,Production,High,2024-11-12,2026-03-05,2028-03-01
+AST-00173,WKS-CS-0003,Desktop,Customer Service,Windows,11 22H2,Production,Medium,2015-07-19,2024-10-21,2024-10-08
+AST-00174,SVR-AML-0002,Server,Fraud & AML,Windows Server,2019,Development,Medium,2025-09-18,2026-02-28,2029-01-09
+AST-00175,Teller Cash Management (Development),Application,Retail Banking,Teller Cash Management,v2.0,Development,Medium,2017-12-14,2026-03-06,2026-09-18
+AST-00176,WKS-DA-0006,Desktop,Data & Analytics,Windows,11 22H2,Production,High,2016-09-23,2024-05-26,2024-10-08
+AST-00177,DB-CBK-003,Database,Commercial Banking,MySQL,5.7,Development,Low,2019-03-06,2023-09-20,2023-10-31
+AST-00178,WKS-CORE-0007,Desktop,Core Banking Systems,Windows,10,Production,Low,2022-09-09,2025-02-08,2025-10-14
+AST-00179,Java Runtime Environment (Production),Application,Data & Analytics,Java Runtime Environment,8,Production,Low,2021-03-06,2026-03-15,2030-12-31
+AST-00180,Trade Settlement Engine (Production),Application,Trading & Markets,Trade Settlement Engine,v3.0,Production,Low,2021-10-13,2026-03-18,2026-10-21
+AST-00181,WKS-CBK-0005,Desktop,Commercial Banking,Windows,11 22H2,Production,Low,2021-10-11,2024-11-06,2024-10-08
+AST-00182,WKS-CORE-0008,Desktop,Core Banking Systems,Windows,11 23H2,Production,Low,2020-09-10,2025-04-05,2025-11-11
+AST-00183,SVR-HR-0002,Server,Human Resources,Red Hat Enterprise Linux,8,Development,Low,2025-08-08,2026-04-24,2029-05-31
+AST-00184,Trade Settlement Engine (Development),Application,Treasury,Trade Settlement Engine,v3.0,Development,Low,2021-04-13,2026-06-14,2026-10-21
+AST-00185,SVR-HR-0003,Server,Human Resources,Ubuntu Server,18.04 LTS,Production,High,2015-02-17,2023-05-03,2023-05-31
+AST-00186,Core Ledger System (Production),Application,Finance & Accounting,Core Ledger System,v7.1,Production,Medium,2022-05-08,2026-04-02,2028-03-01
+AST-00187,WKS-HR-0003,Desktop,Human Resources,Windows,11 23H2,Production,Low,2019-11-01,2025-09-18,2025-11-11
+AST-00188,DB-DA-003,Database,Data & Analytics,SQL Server,2022,Production,Medium,2022-08-14,2026-07-25,2032-01-12
+AST-00189,SVR-TRY-0007,Server,Treasury,Ubuntu Server,22.04 LTS,Development,Medium,2021-03-27,2026-07-20,2027-04-21
+AST-00190,DB-CS-003,Database,Customer Service,SQL Server,2019,Production,High,2020-04-27,2026-05-07,2030-01-08
+AST-00191,SVR-AML-0003,Server,Fraud & AML,Windows Server,2022,Production,Medium,2022-10-22,2026-04-05,2031-10-14
+AST-00192,WKS-MKT-0006,Desktop,Marketing,Windows,11 22H2,Production,Low,2015-02-13,2024-02-27,2024-10-08
+AST-00193,SVR-CORE-0007,Server,Core Banking Systems,Ubuntu Server,20.04 LTS,Production,Medium,2019-07-27,2025-02-09,2025-05-31
+AST-00194,DB-RB-002,Database,Retail Banking,SQL Server,2016,Production,Medium,2024-12-31,2025-11-11,2026-07-14
+AST-00195,SVR-WLM-0004,Server,Wealth Management,Red Hat Enterprise Linux,8,Production,High,2024-05-17,2026-06-14,2029-05-31
+AST-00196,DB-AML-002,Database,Fraud & AML,SQL Server,2016,Production,Medium,2019-09-19,2026-06-23,2026-07-14
+AST-00197,SVR-WLM-0005,Server,Wealth Management,Windows Server,2019,Development,Medium,2019-08-24,2026-03-01,2029-01-09
+AST-00198,Teller Cash Management (Production),Application,Retail Banking,Teller Cash Management,v2.0,Production,Medium,2018-01-24,2026-03-01,2026-09-18
+AST-00199,WKS-WLM-0002,Desktop,Wealth Management,Windows,11 22H2,Production,Low,2017-05-10,2024-09-24,2024-10-08
+AST-00200,DB-CBK-004,Database,Commercial Banking,Oracle Database,12c,Production,Medium,2020-11-27,2021-11-24,2022-07-31
+AST-00201,WKS-FIN-0003,Desktop,Finance & Accounting,Windows,10,Production,Medium,2020-08-09,2025-11-06,2025-10-14
+AST-00202,WKS-CBK-0006,Desktop,Commercial Banking,Windows,11 23H2,Production,Low,2019-07-06,2025-05-12,2025-11-11
+AST-00203,WKS-CBK-0007,Desktop,Commercial Banking,Windows,11 23H2,Production,Medium,2017-01-20,2025-06-18,2025-11-11
+AST-00204,WKS-WLM-0003,Desktop,Wealth Management,Windows,10,Development,Medium,2024-02-26,2025-07-09,2025-10-14
+AST-00205,DB-ITI-003,Database,IT Infrastructure,SQL Server,2016,Development,Medium,2022-06-28,2026-07-05,2026-07-14
+AST-00206,DB-MKT-003,Database,Marketing,Oracle Database,12c,Development,Medium,2019-10-28,2022-01-17,2022-07-31
+AST-00207,SVR-TRD-0005,Server,Trading & Markets,Windows Server,2019,Production,Low,2019-11-16,2026-04-14,2029-01-09
+AST-00208,WKS-CS-0004,Desktop,Customer Service,Windows,11 24H2,Production,Low,2023-04-15,2026-06-22,2026-10-13
+AST-00209,Java Runtime Environment (Development),Application,Data & Analytics,Java Runtime Environment,8,Development,Medium,2024-07-09,2026-05-19,2030-12-31
+AST-00210,SVR-HR-0004,Server,Human Resources,Ubuntu Server,22.04 LTS,Production,High,2020-05-22,2026-03-14,2027-04-21
+AST-00211,SVR-CORE-0008,Server,Core Banking Systems,Ubuntu Server,22.04 LTS,Production,High,2021-06-11,2026-05-12,2027-04-21
+AST-00212,Core Ledger System (Production),Application,Finance & Accounting,Core Ledger System,v7.1,Production,Medium,2024-05-21,2026-03-10,2028-03-01
+AST-00213,Java Runtime Environment (Production),Application,IT Infrastructure,Java Runtime Environment,8,Production,High,2023-09-03,2026-07-06,2030-12-31
+AST-00214,SVR-CS-0007,Server,Customer Service,Windows Server,2012 R2 (ESU Yr3),Development,Low,2020-08-21,2026-03-21,2026-10-13
+AST-00215,SVR-MKT-0007,Server,Marketing,Windows Server,2019,Production,Medium,2023-12-16,2026-07-12,2029-01-09
+AST-00216,SVR-RSK-0004,Server,Risk & Compliance,Ubuntu Server,18.04 LTS,Production,Medium,2022-02-07,2023-02-23,2023-05-31
+AST-00217,SVR-HR-0005,Server,Human Resources,Red Hat Enterprise Linux,8,Production,Medium,2023-02-12,2026-03-24,2029-05-31
+AST-00218,WKS-MKT-0007,Desktop,Marketing,Windows,11 23H2,Development,Medium,2022-08-17,2025-05-01,2025-11-11
+AST-00219,WKS-AML-0006,Desktop,Fraud & AML,Windows,11 22H2,Production,Medium,2022-02-18,2024-07-30,2024-10-08
+AST-00220,DB-RSK-003,Database,Risk & Compliance,SQL Server,2016,Production,Medium,2023-10-03,2026-04-03,2026-07-14
